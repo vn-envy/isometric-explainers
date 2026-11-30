@@ -1,0 +1,66 @@
+{
+  "name": "isometric-explainers",
+  "version": "1.0.0",
+  "description": "An agent skill for animated isometric explainer videos: one world, two cuts (16:9 and 9:16), any palette, deterministic frames, strict QA, synthesized sound.",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "claude-code",
+    "explainer",
+    "video",
+    "isometric",
+    "animation",
+    "svg",
+    "education"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vn-envy/isometric-explainers.git"
+  },
+  "homepage": "https://github.com/vn-envy/isometric-explainers#readme",
+  "bugs": {
+    "url": "https://github.com/vn-envy/isometric-explainers/issues"
+  },
+  "type": "module",
+  "bin": {
+    "explainer": "bin/explainer.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "explainer": "node bin/explainer.mjs",
+    "doctor": "node tools/doctor.mjs",
+    "selftest": "node tools/selftest.mjs",
+    "make": "node tools/make.mjs",
+    "qa": "node tools/qa.mjs",
+    "apidoc": "node tools/apidoc.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "harfbuzzjs": "1.6.2",
+    "playwright-core": "1.56.1",
+    "typescript": "5.9.3",
+    "wawoff2": "2.0.1"
+  },
+  "files": [
+    "SKILL.md",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "bin/",
+    "tools/",
+    "kit/",
+    "docs/",
+    "examples/",
+    "fonts/",
+    "vendor/",
+    "brand/",
+    "brand.json",
+    "palettes.json",
+    "pronunciation.json",
+    "ledger.json",
+    "tsconfig.json"
+  ]
+}

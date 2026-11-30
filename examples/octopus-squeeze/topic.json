@@ -1,0 +1,69 @@
+{
+ "slug": "octopus-squeeze",
+ "topic": "How an octopus squeezes through a tiny hole",
+ "kind": "daily",
+ "trend": {
+  "what": "A study in the Journal of Experimental Biology, published 5 Nov 2026, filmed common and Mayan octopuses squeezing between acrylic boxes and found a 3-step escape when the hole is wider than the gap between the octopus's eyes and a 4-step escape when it is narrower. Science News and Popular Science (5 Nov), Reuters (syndicated 6 Nov) and IFLScience covered it. The video explains the generic mechanism (a body with no skeleton, its hard parts, the eye gap as a guide, probe, grip and squeeze, the extra step for a narrower hole, and the open question of what limits the squeeze). It names no researcher and shows no institution.",
+  "where": [
+   "news: Science News, How octopuses squeeze through tiny openings, step by step (5 Nov 2026)",
+   "news: The Company of Biologists press release, How octopuses squeeze through too small gaps (5 Nov 2026)",
+   "news: Reuters, Octopuses follow two strategies to squeeze through tiny holes (6 Nov 2026, syndicated); Popular Science (5 Nov 2026); IFLScience (5-6 Nov 2026)",
+   "social: no platform trend list or view counts were verified; octopus escape clips are a familiar viral genre, but the trend rests on the coverage above"
+  ],
+  "seen": "5-6 November 2026, searched 9 November 2026; the coverage cited is within the 7 days before the post date, 9 November 2026"
+ },
+ "sources": [
+  {
+   "title": "Journal of Experimental Biology, Overcoming environmental constraints: octopus uses 3-step or 4-step strategies to squeeze through small holes (5 Nov 2026)",
+   "url": "https://journals.biologists.com/jeb/article/229/21/jeb252825/"
+  },
+  {
+   "title": "The Company of Biologists via EurekAlert, How octopuses squeeze through too small gaps (5 Nov 2026)",
+   "url": "https://www.eurekalert.org/news-releases/1149776"
+  },
+  {
+   "title": "Science News, How octopuses squeeze through tiny openings, step by step (5 Nov 2026)",
+   "url": "https://sciencenews.org/article/octopuses-squeeze-escape-steps-video"
+  },
+  {
+   "title": "Reuters via The Kathmandu Post, Octopuses follow two strategies to squeeze through tiny holes (6 Nov 2026)",
+   "url": "https://kathmandupost.com/climate-environment/2026/11/06/octopuses-follow-two-strategies-to-squeeze-through-tiny-holes"
+  },
+  {
+   "title": "Frontiers in Cell and Developmental Biology, Kier, The Musculature of Coleoid Cephalopod Arms and Tentacles (2016)",
+   "url": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2016.00010/full"
+  }
+ ],
+ "post": {
+  "youtubeTitle": "How an octopus squeezes through a tiny hole, step by step",
+  "shortsTitle": "How an octopus squeezes through a tiny hole",
+  "hook": "Octopuses can squeeze through holes smaller than their bodies. A new study filmed how they do it, step by step.",
+  "lines": [
+   "If the hole is wider than its eye gap, an octopus probes with one arm, threads more through to grip the far wall, then squeezes through.",
+   "In the study, when the hole was narrower than their eye gap, common octopuses added a step: arms first, then the body."
+  ],
+  "hashtags": [
+   "#octopus",
+   "#biology",
+   "#science",
+   "#howitworks"
+  ],
+  "hashtagsX": [
+   "#octopus",
+   "#science"
+  ],
+  "tags": [
+   "octopus",
+   "octopus escape",
+   "how an octopus squeezes through holes",
+   "muscular hydrostat",
+   "animal behaviour",
+   "marine biology",
+   "octopus arms",
+   "cephalopod",
+   "how it works",
+   "isometric animation"
+  ],
+  "sourcesLine": "Journal of Experimental Biology; The Company of Biologists; Science News; Reuters; Frontiers in Cell and Developmental Biology."
+ }
+}

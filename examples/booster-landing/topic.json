@@ -1,0 +1,81 @@
+{
+ "slug": "booster-landing",
+ "topic": "How a falling rocket lands upright",
+ "kind": "daily",
+ "trend": {
+  "what": "A giant reusable rocket flew its 15th test flight on 13 Nov 2026, with plans announced beforehand to bring both of its stages back to its launch tower; a launch-week preview (9 Nov) and a briefing (14 Nov) covered the attempt, and the booster was reported diverted to an offshore splashdown. The video explains the generic mechanism by which a falling rocket booster flies back and lands upright (turning round, a boostback burn, falling tail first with fins steering, a late landing burn to zero speed, the engines swivelling), lands it on a pad on legs, and names no company, vehicle, place or person and makes no claim about this flight's outcome beyond the hook's 'tried'.",
+  "where": [
+   "news: Astronomy magazine, What's launching this week: a double catch attempt (9 Nov 2026)",
+   "news: SpaceNexus Daily briefing, Saturday 14 November 2026 (the flight lifted off on 13 Nov; the booster diverted to an offshore splashdown)",
+   "social: not verified; no platform trend list or view counts were checked, so the trend rests on the coverage above"
+  ],
+  "seen": "9-14 November 2026, searched 15 November 2026; the coverage cited is within the 7 days before the post date, 15 November 2026"
+ },
+ "sources": [
+  {
+   "title": "Astronomy magazine, What's launching this week: SpaceX goes for a Starship double catch (9 Nov 2026)",
+   "url": "https://www.astronomy.com/whats-launching-this-week/spacex-goes-for-a-starship-double-catch/"
+  },
+  {
+   "title": "SpaceNexus, SpaceNexus Daily, Saturday, November 14, 2026",
+   "url": "https://spacenexus.us/briefing/2026-11-14.md"
+  },
+  {
+   "title": "National Academies, Blackmore, Autonomous Precision Landing of Space Rockets, in Frontiers of Engineering (2017)",
+   "url": "https://www.nationalacademies.org/read/23659/chapter/10"
+  },
+  {
+   "title": "DLR and CNES, Klevanski et al., Aerodynamic studies in preparation for CALLISTO, a reusable first-stage demonstrator (IAC 2018)",
+   "url": "https://elib.dlr.de/122062/1/IAC2018_D2.6.3_CALLISTO.pdf"
+  },
+  {
+   "title": "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Four Forces on a Rocket",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-rocket-forces/"
+  },
+  {
+   "title": "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Gimbaled Thrust",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gimbal/"
+  },
+  {
+   "title": "NASA Glenn Research Center, Beginner's Guide to Aeronautics: The Drag Equation",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/"
+  },
+  {
+   "title": "NASA Glenn Research Center, Earth Atmosphere Model (Metric Units)",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html"
+  }
+ ],
+ "post": {
+  "youtubeTitle": "How a falling rocket lands upright",
+  "shortsTitle": "How a falling rocket lands upright",
+  "hook": "A giant rocket tried this week to bring both its stages home. How does a falling rocket land upright?",
+  "lines": [
+   "After it drops away, the booster turns round and burns back towards its launch site, then falls tail first, steered by its fins.",
+   "A late engine burn, with thrust bigger than its weight, brings its speed to zero just as it reaches the pad.",
+   "Some boosters are caught by arms on their launch tower instead of landing on legs."
+  ],
+  "hashtags": [
+   "#space",
+   "#rocket",
+   "#science",
+   "#howitworks"
+  ],
+  "hashtagsX": [
+   "#space",
+   "#rocket"
+  ],
+  "tags": [
+   "rocket landing",
+   "reusable rocket",
+   "booster",
+   "boostback burn",
+   "grid fins",
+   "landing burn",
+   "gimbal",
+   "space",
+   "how it works",
+   "isometric animation"
+  ],
+  "sourcesLine": "National Academies; NASA; DLR and CNES; Astronomy magazine; SpaceNexus."
+ }
+}

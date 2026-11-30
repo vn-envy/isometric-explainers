@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "about": "Eight palettes, every one built from the isogen family ramps (vendor/isogen.js FAM) and their mono greys. Scenes never name a colour: they name a role (structure, ground, water, air, power, signal) and a state (normal, lit), and the palette resolves it, so every topic renders in every palette.",
+  "roles": [
+    "structure",
+    "ground",
+    "water",
+    "air",
+    "power",
+    "signal"
+  ],
+  "ramps": {
+    "light": {
+      "blue": {
+        "face": "#f3f7fc",
+        "mid": "#dbe8f7",
+        "shade": "#b0cbea",
+        "stroke": "#3c76b9",
+        "detail": "#357ac9",
+        "active": "#4d8acf",
+        "card": "#f3f7fc"
+      },
+      "violet": {
+        "face": "#f7f5fc",
+        "mid": "#e9e4f6",
+        "shade": "#cdc1ea",
+        "stroke": "#7861b9",
+        "detail": "#8060c9",
+        "active": "#8f73cf",
+        "card": "#f7f5fc"
+      },
+      "teal": {
+        "face": "#f2f8f8",
+        "mid": "#d9ebeb",
+        "shade": "#a8d2d2",
+        "stroke": "#2b8588",
+        "detail": "#208c8c",
+        "active": "#3b9a9a",
+        "card": "#f2f8f8"
+      },
+      "amber": {
+        "face": "#fbf7f2",
+        "mid": "#f0e3cd",
+        "shade": "#e5ccaa",
+        "stroke": "#a97935",
+        "detail": "#bd7d24",
+        "active": "#c58d3e",
+        "card": "#fbf7f2"
+      },
+      "mono": {
+        "face": "#ffffff",
+        "mid": "#eceef1",
+        "shade": "#d3d7dd",
+        "stroke": "#1d2129",
+        "detail": "#6e7580",
+        "active": "#7d8592",
+        "card": "#ffffff"
+      }
+    },
+    "dark": {
+      "blue": {
+        "face": "#313f55",
+        "mid": "#3e5271",
+        "shade": "#4c688c",
+        "stroke": "#8bbaee",
+        "detail": "#80b7f3",
+        "active": "#75a6dd",
+        "card": "#c9dbf1"
+      },
+      "violet": {
+        "face": "#393a54",
+        "mid": "#4e4a6f",
+        "shade": "#645b8a",
+        "stroke": "#b5a3eb",
+        "detail": "#b49aef",
+        "active": "#a38dd9",
+        "card": "#d8cff3"
+      },
+      "teal": {
+        "face": "#2e414e",
+        "mid": "#385862",
+        "shade": "#437078",
+        "stroke": "#7ac7cb",
+        "detail": "#6bc7c7",
+        "active": "#62b4b6",
+        "card": "#c5e3e3"
+      },
+      "amber": {
+        "face": "#413f40",
+        "mid": "#5d5448",
+        "shade": "#7a6950",
+        "stroke": "#ddbb85",
+        "detail": "#e6b86f",
+        "active": "#cfa768",
+        "card": "#efdcbc"
+      },
+      "mono": {
+        "face": "#1a1f27",
+        "mid": "#262c36",
+        "shade": "#353d49",
+        "stroke": "#f3f5f8",
+        "detail": "#9aa2ae",
+        "active": "#9aa2ae",
+        "card": "#e3e7ed"
+      }
+    }
+  },
+  "common": {
+    "light": {
+      "ink": "#2a3442",
+      "hot": "#c4462d",
+      "go": "#378a52",
+      "gold": "#dcae3c",
+      "goldEdge": "#a97d22",
+      "white": "#ffffff",
+      "activeMark": "#ffffff"
+    },
+    "dark": {
+      "ink": "#0b0f16",
+      "hot": "#ef8a70",
+      "go": "#74c78d",
+      "gold": "#e9c05a",
+      "goldEdge": "#b8893a",
+      "white": "#e8edf5",
+      "activeMark": "#111722"
+    },
+    "mono-light": {
+      "ink": "#2a2f38",
+      "hot": "#a4abb6",
+      "go": "#4a4f58",
+      "gold": "#c9ced5",
+      "goldEdge": "#6e7580",
+      "white": "#ffffff",
+      "activeMark": "#ffffff"
+    },
+    "mono-dark": {
+      "ink": "#0a0d12",
+      "hot": "#c4cad3",
+      "go": "#7d8592",
+      "gold": "#c4cad3",
+      "goldEdge": "#f3f5f8",
+      "white": "#e8edf5",
+      "activeMark": "#111722"
+    }
+  },
+  "pages": {
+    "light": {
+      "bg": "#f8f9fc",
+      "ink": "#1d2129",
+      "muted": "#5c657c",
+      "surface": "#ffffff",
+      "track": "#e6e9ef"
+    },
+    "dark": {
+      "bg": "#171923",
+      "ink": "#f3f5f8",
+      "muted": "#bac3d7",
+      "surface": "#252a33",
+      "track": "#343a44"
+    },
+    "mono-light": {
+      "bg": "#f8f9fb",
+      "ink": "#1d2129",
+      "muted": "#545a64",
+      "surface": "#ffffff",
+      "track": "#d8dce2"
+    },
+    "mono-dark": {
+      "bg": "#15181e",
+      "ink": "#f3f5f8",
+      "muted": "#c9cdd3",
+      "surface": "#252a33",
+      "track": "#343a44"
+    }
+  },
+  "palettes": {
+    "colour-light": {
+      "label": "Colour on light",
+      "kind": "colour",
+      "mode": "light",
+      "page": "light",
+      "common": "light",
+      "mark": "light",
+      "roles": {
+        "structure": "blue",
+        "ground": "teal",
+        "water": "blue",
+        "air": "blue",
+        "power": "amber",
+        "signal": "violet"
+      }
+    },
+    "colour-dark": {
+      "label": "Colour on dark",
+      "kind": "colour",
+      "mode": "dark",
+      "page": "dark",
+      "common": "dark",
+      "mark": "dark",
+      "roles": {
+        "structure": "blue",
+        "ground": "teal",
+        "water": "blue",
+        "air": "blue",
+        "power": "amber",
+        "signal": "violet"
+      }
+    },
+    "mono-light": {
+      "label": "Mono on light",
+      "kind": "mono",
+      "mode": "light",
+      "page": "mono-light",
+      "common": "mono-light",
+      "mark": "mono-light",
+      "roles": {
+        "structure": "mono",
+        "ground": "mono",
+        "water": "mono",
+        "air": "mono",
+        "power": "mono",
+        "signal": "mono"
+      }
+    },
+    "mono-dark": {
+      "label": "Mono on dark",
+      "kind": "mono",
+      "mode": "dark",
+      "page": "mono-dark",
+      "common": "mono-dark",
+      "mark": "mono-dark",
+      "roles": {
+        "structure": "mono",
+        "ground": "mono",
+        "water": "mono",
+        "air": "mono",
+        "power": "mono",
+        "signal": "mono"
+      }
+    },
+    "blue-light": {
+      "label": "Blue led, light",
+      "kind": "accent",
+      "mode": "light",
+      "page": "mono-light",
+      "common": "mono-light",
+      "mark": "light",
+      "roles": {
+        "structure": "mono",
+        "ground": "mono",
+        "water": "mono",
+        "air": "mono",
+        "power": "mono",
+        "signal": "mono"
+      },
+      "accent": "blue"
+    },
+    "blue-dark": {
+      "label": "Blue led, dark",
+      "kind": "accent",
+      "mode": "dark",
+      "page": "mono-dark",
+      "common": "mono-dark",
+      "mark": "dark",
+      "roles": {
+        "structure": "mono",
+        "ground": "mono",
+        "water": "mono",
+        "air": "mono",
+        "power": "mono",
+        "signal": "mono"
+      },
+      "accent": "blue"
+    },
+    "violet-light": {
+      "label": "Violet led, light",
+      "kind": "accent",
+      "mode": "light",
+      "page": "mono-light",
+      "common": "mono-light",
+      "mark": "light",
+      "roles": {
+        "structure": "mono",
+        "ground": "mono",
+        "water": "mono",
+        "air": "mono",
+        "power": "mono",
+        "signal": "mono"
+      },
+      "accent": "violet"
+    },
+    "violet-dark": {
+      "label": "Violet led, dark",
+      "kind": "accent",
+      "mode": "dark",
+      "page": "mono-dark",
+      "common": "mono-dark",
+      "mark": "dark",
+      "roles": {
+        "structure": "mono",
+        "ground": "mono",
+        "water": "mono",
+        "air": "mono",
+        "power": "mono",
+        "signal": "mono"
+      },
+      "accent": "violet"
+    }
+  },
+  "accentRule": "An accent-led palette (blue-*, violet-*) is the mono world with one accent colour doing every saturated job: the lit subject (active), every live phenomenon (detail), caption and plate rims (accent), hot and go. Bodies, ground and resting phenomena stay neutral, so meaning is carried by form exactly as in mono.",
+  "picker": {
+    "noRepeatDays": 1,
+    "monoPerWeek": 2,
+    "differentPerDay": true
+  }
+}

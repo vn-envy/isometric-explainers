@@ -1,0 +1,85 @@
+{
+ "slug": "flyby-boost",
+ "topic": "How a flyby flings a spacecraft",
+ "kind": "daily",
+ "trend": {
+  "what": "Twin probes bound for Mars each made a powered flyby of Earth, on 7 and 9 Nov 2026, using Earth's gravity together with an engine burn at the closest point to fling themselves towards Mars; NASA announced the completed flybys on 9 Nov, and Space dot com and New Space Economy covered them on 10 Nov. The video explains the generic mechanism (a gravity assist seen from the planet and from the Sun, and why a burn at the closest point gives more energy) and names no mission, agency, person, launch vehicle or company on screen.",
+  "where": [
+   "news: NASA, NASA's ESCAPADE Completes Powered Earth Flybys, Now En Route to Mars (9 Nov 2026)",
+   "news: Space dot com, NASA's twin ESCAPADE Mars probes slingshot around Earth in unprecedented double 'gravity assist' (10 Nov 2026)",
+   "news: New Space Economy, ESCAPADE Completes Powered Earth Flybys and Begins Its Cruise to Mars (10 Nov 2026)",
+   "social: the research sweep found the double flyby shared across space communities; no platform trend list or view counts were verified, so the trend rests on the coverage above"
+  ],
+  "seen": "9-10 November 2026, searched 14 November 2026; the coverage cited is within the 7 days before the post date, 14 November 2026"
+ },
+ "sources": [
+  {
+   "title": "NASA, NASA's ESCAPADE Completes Powered Earth Flybys, Now En Route to Mars (9 Nov 2026)",
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/"
+  },
+  {
+   "title": "NASA, NASA's Twin ESCAPADE Spacecraft to Slingshot Past Earth on Way to Mars (2 Nov 2026)",
+   "url": "https://science.nasa.gov/blogs/escapade/2026/11/02/nasas-twin-escapade-spacecraft-to-slingshot-past-earth-on-way-to-mars/"
+  },
+  {
+   "title": "Space dot com, NASA's twin ESCAPADE Mars probes slingshot around Earth in unprecedented double gravity assist (10 Nov 2026)",
+   "url": "https://www.space.com/astronomy/mars/nasas-escapade-twin-mars-probes-execute-a-1st-of-its-kind-gravity-slingshot-around-earth"
+  },
+  {
+   "title": "NASA, Basics of Space Flight, Chapter 4: Trajectories",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter4-1/"
+  },
+  {
+   "title": "NASA, Basics of Space Flight: A Gravity Assist Primer",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/"
+  },
+  {
+   "title": "American Journal of Physics, Van Allen, Gravitational assist in celestial mechanics: a tutorial (2003)",
+   "url": "https://www.uv.es/jfgf/AJP00448.pdf"
+  },
+  {
+   "title": "ESA, What are gravity assists",
+   "url": "https://www.esa.int/Enabling_Support/Operations/What_are_gravity_assists"
+  },
+  {
+   "title": "NASA Technical Reports Server, Adams and Richardson, Using the Two-Burn Escape Maneuver for Fast Transfers in the Solar System and Beyond (2010)",
+   "url": "https://ntrs.nasa.gov/api/citations/20100033146/downloads/20100033146.pdf"
+  },
+  {
+   "title": "NASA Goddard, Earth Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  }
+ ],
+ "post": {
+  "youtubeTitle": "How a flyby flings a spacecraft towards Mars",
+  "shortsTitle": "How a flyby flings a spacecraft",
+  "hook": "Two Mars probes just swung past Earth, firing their engines at the closest point. How does a flyby fling a spacecraft?",
+  "lines": [
+   "Seen from Earth, gravity alone sends a probe off at the speed it came in with; seen from the Sun, the bend swings it the way Earth moves, so it leaves faster.",
+   "A burn at the closest point, where the probe is fastest, adds more energy for the same fuel."
+  ],
+  "hashtags": [
+   "#space",
+   "#mars",
+   "#science",
+   "#howitworks"
+  ],
+  "hashtagsX": [
+   "#space",
+   "#mars"
+  ],
+  "tags": [
+   "gravity assist",
+   "slingshot",
+   "flyby",
+   "spacecraft",
+   "mars",
+   "orbit",
+   "oberth effect",
+   "space",
+   "how it works",
+   "isometric animation"
+  ],
+  "sourcesLine": "NASA; Space dot com; American Journal of Physics; ESA."
+ }
+}

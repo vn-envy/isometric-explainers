@@ -1,0 +1,77 @@
+{
+ "slug": "cold-atoms",
+ "topic": "How lasers chill atoms to near absolute zero",
+ "kind": "daily",
+ "trend": {
+  "what": "Scientists cooled about 20,000 rubidium atoms aboard China's Tiangong space station into a Bose-Einstein condensate at an equivalent temperature of 9.7 picokelvin (7.0-12.9 pK), about four times lower than the previous record (38 pK in a drop tower; 52 pK on the ISS), reported in Science on 5 Nov 2026. Science News (5 Nov), Phys.org (6 Nov), Interesting Engineering (7 Nov), Science magazine's news site and the South China Morning Post covered it. The video explains the generic mechanism (laser cooling, optical molasses, an optical trap and evaporative cooling, why microgravity lets the cloud get colder, and how the temperature is read from the cloud's spread). It shows no flags, logos or people and names no researcher.",
+  "where": [
+   "news: Science News, Record-low temperature created on China's space station (5 Nov 2026): 'Scientists cooled a collection of atoms to about 10 picokelvins, or 10 trillionths of a kelvin.'",
+   "news: Science X (Phys.org), Scientists achieve record-breaking low temperature on China's space station (6 Nov 2026): 'The measured equivalent temperature was 9.7 picokelvin, four times lower than the previous record.'",
+   "news: Interesting Engineering (7 Nov 2026); Science magazine news and the South China Morning Post (5-6 Nov 2026)",
+   "social: no platform trend list or view counts were verified; the trend rests on the coverage above"
+  ],
+  "seen": "5-7 November 2026, searched 8 November 2026; the coverage cited is within the 7 days before the post date, 8 November 2026"
+ },
+ "sources": [
+  {
+   "title": "Science X, Scientists achieve record-breaking low temperature on China's space station (6 Nov 2026)",
+   "url": "https://phys.org/news/2026-11-scientists-temperature-china-space-station.html"
+  },
+  {
+   "title": "Science News, Record-low temperature created on China's space station (5 Nov 2026)",
+   "url": "https://www.sciencenews.org/article/lowest-temperature-china-space-station"
+  },
+  {
+   "title": "Interesting Engineering, China sets 9.7 picokelvin record with ultracold atoms in orbit (7 Nov 2026)",
+   "url": "https://interestingengineering.com/space/china-sets-9-7-picokelvin-record-ultracold-atoms-orbit"
+  },
+  {
+   "title": "NASA Jet Propulsion Laboratory, NASA's Cold Atom Lab Takes One Giant Leap for Quantum Science (12 Jun 2020)",
+   "url": "https://www.jpl.nasa.gov/news/nasas-cold-atom-lab-takes-one-giant-leap-for-quantum-science/"
+  },
+  {
+   "title": "National Institute of Standards and Technology, A Century of Excellence (SP 958), Laser Cooling of Atoms",
+   "url": "https://nvlpubs.nist.gov/nistpubs/sp958-lide/html/200-202.html"
+  },
+  {
+   "title": "University of Alberta, Ultracold Quantum Gases Laboratory, Evaporative cooling",
+   "url": "https://sites.ualberta.ca/~ljleblan/background/evaporative-cooling.html"
+  },
+  {
+   "title": "Science News Explores, Explainer: How lasers make optical molasses (16 Apr 2014)",
+   "url": "https://www.snexplores.org/article/explainer-how-lasers-make-%E2%80%98optical-molasses%E2%80%99"
+  }
+ ],
+ "post": {
+  "youtubeTitle": "How lasers chill atoms to near absolute zero, in space",
+  "shortsTitle": "How lasers chill atoms to near absolute zero",
+  "hook": "Atoms chilled aboard China's space station have set a cold record: about 10 trillionths of a degree above absolute zero. Here's how.",
+  "lines": [
+   "Laser light tuned just below the atoms' colour slows them from every side, then a trap of light lets the fastest escape.",
+   "In orbit the cloud barely sags or falls, so it can be cooled further and watched far longer: 7 seconds here."
+  ],
+  "hashtags": [
+   "#physics",
+   "#science",
+   "#space",
+   "#howitworks"
+  ],
+  "hashtagsX": [
+   "#physics",
+   "#science"
+  ],
+  "tags": [
+   "laser cooling",
+   "absolute zero",
+   "bose einstein condensate",
+   "evaporative cooling",
+   "ultracold atoms",
+   "coldest temperature",
+   "space station",
+   "quantum physics",
+   "how it works",
+   "isometric animation"
+  ],
+  "sourcesLine": "Science X; Science News; Interesting Engineering; NASA JPL; NIST; University of Alberta; Science News Explores."
+ }
+}

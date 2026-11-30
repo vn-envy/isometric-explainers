@@ -1,0 +1,18 @@
+# Everything rendered is reproducible from the sources: never commit frames, sound or video.
+node_modules/
+out/
+*.mp4
+*.webm
+*.wav
+*.m4a
+*.opus
+*.ogg
+*.mp3
+*.aac
+*.flac
+frames/
+# The one exception: a narrated cut's voice clips (topics/<slug>/voice/<lang>/<sha256>.opus, Ogg Opus 64 kb/s, with
+# their manifest.json). They are the source of truth: the same request may not return the same audio, so a
+# re-render from a fresh clone must use the stored clips and make 0 Sarvam calls. Mock clips live in out/ and never
+# reach a topic folder.
+!topics/*/voice/*/*.opus

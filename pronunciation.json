@@ -1,0 +1,62 @@
+{
+ "note": "The kit's pronunciation dictionary, one block per language: what the voice is given for a unit that follows a number (units) or for a word written in Latin script (words), wherever a topic's glossary.json gives no spoken form of its own (the glossary wins). tools/voice-lib.mjs spokenOf applies it to the text before the request, so the review sheet's column 'What the voice is given' shows the result, the approval covers it, and an edit here re-keys exactly the sentences it changes. Started from the real spike (docs/strategy/indic-voiceovers-spike-2026-10-16.md 3.9 and 6, 16 Oct 2026): Telugu drops the 'g' of '2 g' on bulbul:v3 and v4 Flash ('up to two' what?); v4 Flash garbles 'Skirts' in Hindi and Bengali (v3 said it right); one v4 Hindi take said 'turns' for 'tonne' (the kit sends टन, in the script). Every block applies, and its effect is reviewed sentence by sentence: whatever it changes shows in the review sheet and is approved with the text (no real synthesis before). Hindi was reviewed with a native speaker's sign-off of a Hindi short; the Bengali and Telugu blocks (reviewed: null) are proposals from the spike for their native reviewers to confirm or replace. The word -> replacement shape is Sarvam's own (pronunciations.<language code>), so a block can be uploaded as a dict_id if a word ever has to be fixed on Sarvam's side (voice-lib.mjs DICT).",
+ "langs": {
+  "hi": {
+   "reviewed": "with the Hindi short's review sheet (the publisher signs off what the voice is given)",
+   "units": {
+    "kN": "किलोन्यूटन",
+    "g": "जी-फ़ोर्स",
+    "%": "परसेंट",
+    "km/h": "किलोमीटर प्रति घंटा",
+    "m/s": "मीटर प्रति सेकंड",
+    "m²": "वर्ग मीटर",
+    "kg": "किलो",
+    "km": "किलोमीटर",
+    "kW": "किलोवाट",
+    "MW": "मेगावाट",
+    "t": "टन"
+   },
+   "words": {
+    "Skirts": "स्कर्ट्स",
+    "skirts": "स्कर्ट्स",
+    "F1": "एफ़-वन",
+    "COPV": "सी-ओ-पी-वी"
+   },
+   "notes": {
+    "g": "जी-फ़ोर्स: a bare जी sounds like the honorific or like 2G (the mobile network)",
+    "%": "परसेंट, the Shorts register (प्रतिशत is the written one)",
+    "Skirts": "the spike heard v4 Flash say स्कर्स; v3 said स्कर्ट्स, which is what it is given"
+   }
+  },
+  "bn": {
+   "reviewed": null,
+   "units": {
+    "kN": "কিলোনিউটন",
+    "g": "জি-ফোর্স"
+   },
+   "words": {
+    "Skirts": "স্কার্টস",
+    "skirts": "স্কার্টস"
+   },
+   "notes": {
+    "g": "proposed: the spike did not test the bare g in Bengali; the native reviewer confirms",
+    "Skirts": "the reading the spike heard from v3 (rehan); v4 Flash said স্কটস"
+   }
+  },
+  "te": {
+   "reviewed": null,
+   "units": {
+    "kN": "కిలోన్యూటన్",
+    "g": "జీ"
+   },
+   "words": {
+    "Skirts": "స్కర్ట్స్",
+    "skirts": "స్కర్ట్స్"
+   },
+   "notes": {
+    "g": "the spike's fix: v3 shubh and v4 tarun both read '2 g' as రెండు, dropping the g; the native reviewer may prefer జీ-ఫోర్స్",
+    "Skirts": "the reading the spike heard from v3; v4 Flash said స్కార్టులు"
+   }
+  }
+ }
+}

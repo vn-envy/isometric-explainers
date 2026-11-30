@@ -1,0 +1,8 @@
+{
+  "about": "Your brand on every video: the end card's name and tagline, the long cut's title-card eyebrow, the sign-off at the end of every post's copy, and the mark (an SVG with a viewBox, one for light palettes and one for dark). Every field is optional; an empty tagline or signOff is left out.",
+  "name": "Isometric Explainers",
+  "tagline": "",
+  "eyebrow": "HOW IT WORKS",
+  "signOff": "",
+  "mark": { "light": "brand/mark-light.svg", "dark": "brand/mark-dark.svg" }
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "wind-turbine",
+  "topic": "How a wind turbine makes electricity",
+  "kind": "example",
+  "sources": [
+    { "title": "IEA Wind TCP Task 37: Systems Engineering in Wind Energy, WP2.1 Reference Wind Turbines (IEA-3.4-130-RWT), NREL/TP-5000-73492", "url": "https://docs.nrel.gov/docs/fy19osti/73492.pdf" },
+    { "title": "IEA-3.4-130-RWT windIO model (turbine geometry)", "url": "https://github.com/IEAWindTask37/IEA-3.4-130-RWT" },
+    { "title": "Wikipedia, Betz's law", "url": "https://en.wikipedia.org/wiki/Betz%27s_law" },
+    { "title": "US DOE, How a Wind Turbine Works (text version)", "url": "https://www.energy.gov/eere/wind/how-wind-turbine-works-text-version" },
+    { "title": "US EIA, How much electricity does an American home use?", "url": "https://www.eia.gov/tools/faqs/faq.php?id=97&t=3" },
+    { "title": "North Dakota PSC case 10-0147 (690 V generators, 34.5 kV collection)", "url": "https://psc.nd.gov/" }
+  ],
+  "post": {
+    "youtubeTitle": "How a wind turbine makes electricity, step by step",
+    "hook": "Wind in. Electricity out. Here is everything in between.",
+    "lines": ["Each blade is a wing: lift, not push, turns the rotor.", "A gearbox spins the generator about 100 times faster than the blades."],
+    "hashtags": ["#windenergy", "#howitworks", "#engineering", "#renewableenergy"],
+    "tags": ["wind turbine", "how it works", "renewable energy", "electricity", "engineering explained", "isometric animation"]
+  }
+}

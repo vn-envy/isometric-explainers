@@ -1,0 +1,27 @@
+{
+  "slug": "satellite-comms",
+  "topic": "How satellites send and receive signals from Earth",
+  "kind": "example",
+  "sources": [
+    { "title": "ESA, Types of orbits", "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits" },
+    { "title": "NASA Earth Observatory, Catalog of Earth Satellite Orbits", "url": "https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits" },
+    { "title": "S. V. Hum, University of Toronto ECE422, Satellite Links", "url": "https://www.waves.utoronto.ca/prof/svhum/ece422/notes/23-satellite.pdf" },
+    { "title": "G. D. Durgin, Georgia Tech ECE 6390, ASD5 Earth Station Look Angles", "url": "https://propagation.ece.gatech.edu/ECE6390/notes/ASD5.pdf" },
+    { "title": "47 CFR 25.202 (Ku-band frequencies)", "url": "https://www.law.cornell.edu/cfr/text/47/25.202" },
+    { "title": "Wikipedia, Transponder (satellite communications)", "url": "https://en.wikipedia.org/wiki/Transponder_(satellite_communications)" },
+    { "title": "Wikipedia, Geostationary orbit", "url": "https://en.wikipedia.org/wiki/Geostationary_orbit" },
+    { "title": "Wikipedia, Parabolic antenna", "url": "https://en.wikipedia.org/wiki/Parabolic_antenna" },
+    { "title": "NIST CODATA, speed of light", "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c" },
+    { "title": "Thales, Travelling Wave Tubes for Space", "url": "https://www.thalesgroup.com/en/solutions-catalogue/space/travelling-wave-tubes-space-navigation" },
+    { "title": "LyngSat footprint tables", "url": "https://lyngsat.com/maps/footprints/Eutelsat-9B-Wide.html" },
+    { "title": "Satellite Signals, 22 deg offset dish", "url": "https://www.satsig.net/22-deg-offset-dish.htm" },
+    { "title": "Wikipedia, Communications satellite", "url": "https://en.wikipedia.org/wiki/Communications_satellite" }
+  ],
+  "post": {
+    "youtubeTitle": "How satellites send and receive signals from Earth",
+    "hook": "A satellite TV signal travels about 75 000 km, up and back down. Here is how.",
+    "lines": ["A dish beams the signal up, the satellite shifts and boosts it, and sends it back down over a whole country.", "Even at the speed of light, the trip takes about a quarter of a second."],
+    "hashtags": ["#space", "#satellite", "#howitworks", "#engineering"],
+    "tags": ["satellite", "geostationary orbit", "how it works", "radio", "satellite dish", "isometric animation"]
+  }
+}

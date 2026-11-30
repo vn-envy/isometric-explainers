@@ -122,10 +122,13 @@ export function rings(c: Cam, centre: V3, t: number, o: { role?: string; op?: nu
   }
   return s;
 }
+/** the 'hot' colour for light and heat drawn on bg, or the structure's mark colour where 'hot' would read below 3:1 at
+ *  0.9 opacity (in mono-light 'hot' is a pale grey, 2.2:1 on the page; the dashes still tell rays apart by form) */
+const hotOn = (bg: string) => { const h = col('structure', 'hot'); return contrast(mixHex(bg, h, .9), bg) >= 3 ? h : markOnAt('structure', bg); };
 /** light rays: straight dashed rays (hot), travelling from `from` to `to` (world points), optionally bouncing */
 export function rays(c: Cam, segs: V3[][], t: number, o: { op?: number; speed?: number; color?: string; w?: number; draw?: number; on?: string } = {}) {
   const op = o.op ?? 1; if (op <= .003) return '';
-  const colr = o.color || col('structure', 'hot');
+  const colr = o.color || hotOn(o.on || page().bg);
   mark('rays', colr, op, o.on);
   return segs.map(ptsW => {
     let S: number[][] = ptsW.map(q => scr(c, q));
@@ -136,7 +139,7 @@ export function rays(c: Cam, segs: V3[][], t: number, o: { op?: number; speed?: 
 /** heat: wavy lines rising off a hot surface (world points along the surface), staggered, 1.2 s each */
 export function heat(c: Cam, base: V3[], t: number, o: { op?: number; rise?: number; amp?: number; color?: string } = {}) {
   const op = o.op ?? 1; if (op <= .003) return '';
-  const colr = o.color || col('structure', 'hot');
+  const colr = o.color || hotOn(page().bg);
   return base.map((q, i) => {
     const k = ((t / 1.2 + i * .37) % 1 + 1) % 1, p = scr(c, q), rise = (o.rise ?? 34) * k, amp = o.amp ?? 5;
     const pts = Array.from({ length: 13 }, (_, j) => [p[0] + Math.sin(j / 12 * Math.PI * 2 + t * 4) * amp, p[1] - rise - j * 2.6]);
